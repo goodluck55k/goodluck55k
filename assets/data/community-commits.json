@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-11-29T11:57:22+00:00",
+  "fetched_at": "2026-11-30T13:42:18+00:00",
   "payload": {
     "field": "ContributionsCollection.totalCommitContributions",
     "state": "ok",
-    "value": 250,
-    "window": "2025-11-30 / 2026-11-29"
+    "value": 251,
+    "window": "2025-12-01 / 2026-11-30"
   },
   "reason": null,
   "schema": 1,
