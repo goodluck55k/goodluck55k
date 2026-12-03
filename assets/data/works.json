@@ -35,8 +35,8 @@
       }
     ]
   },
-  "reason": null,
+  "reason": "HTTP_404",
   "schema": 1,
   "source": "https://api.github.com/users/goodluck55k/repos + repository languages and fork comparison · auto-discovery",
-  "state": "ok"
+  "state": "stale"
 }
