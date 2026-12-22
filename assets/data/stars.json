@@ -1,8 +1,18 @@
 {
-  "fetched_at": "2026-11-22T11:26:09+00:00",
+  "fetched_at": "2026-12-22T10:14:59+00:00",
   "payload": {
     "policy": "Top 6 public owned non-fork repositories. Dates describe surviving stars, not cancelled historical stars.",
     "series": [
+      {
+        "created_at": "2026-12-21T14:51:20Z",
+        "current": 3,
+        "full_name": "goodluck55k/loki-tva-pcb-badge",
+        "history_state": "unavailable",
+        "name": "loki-tva-pcb-badge",
+        "reason": "GRAPHQL_ERRORS",
+        "source": "/repos/goodluck55k/loki-tva-pcb-badge · stargazers_count (current snapshot; history unavailable)",
+        "starred_at": []
+      },
       {
         "created_at": "2026-10-27T14:04:40Z",
         "current": 1,
@@ -52,18 +62,9 @@
         "name": "human-rate-web",
         "source": "/repos/goodluck55k/human-rate-web · stargazers_count (zero snapshot)",
         "starred_at": []
-      },
-      {
-        "created_at": "2026-05-09T10:53:41Z",
-        "current": 0,
-        "full_name": "goodluck55k/human-talk-checker",
-        "history_state": "ok",
-        "name": "human-talk-checker",
-        "source": "/repos/goodluck55k/human-talk-checker · stargazers_count (zero snapshot)",
-        "starred_at": []
       }
     ],
-    "total_current": 2
+    "total_current": 5
   },
   "reason": null,
   "schema": 1,
