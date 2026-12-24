@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-23T10:00:33+00:00",
+  "fetched_at": "2026-12-24T10:24:23+00:00",
   "payload": {
     "field": "ContributionsCollection.totalPullRequestContributions",
     "state": "ok",
     "value": 83,
-    "window": "2025-12-24 / 2026-12-23"
+    "window": "2025-12-25 / 2026-12-24"
   },
   "reason": null,
   "schema": 1,
