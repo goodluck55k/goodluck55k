@@ -1,11 +1,7 @@
 {
-  "fetched_at": "2026-12-26T09:59:53+00:00",
+  "fetched_at": "2026-12-27T10:17:24+00:00",
   "payload": {
     "days": [
-      {
-        "count": 0,
-        "date": "2025-12-27"
-      },
       {
         "count": 0,
         "date": "2025-12-28"
@@ -1461,20 +1457,18 @@
       {
         "count": 0,
         "date": "2026-12-26"
-      }
-    ],
-    "end": "2026-12-26",
-    "includes_anonymized_private": true,
-    "peak": 228,
-    "start": "2025-12-27",
-    "total": 754,
-    "weeks": [
+      },
       {
         "count": 0,
-        "days": 1,
-        "end": "2025-12-27",
-        "start": "2025-12-27"
-      },
+        "date": "2026-12-27"
+      }
+    ],
+    "end": "2026-12-27",
+    "includes_anonymized_private": true,
+    "peak": 228,
+    "start": "2025-12-28",
+    "total": 754,
+    "weeks": [
       {
         "count": 0,
         "days": 7,
@@ -1786,6 +1780,12 @@
         "days": 7,
         "end": "2026-12-26",
         "start": "2026-12-20"
+      },
+      {
+        "count": 0,
+        "days": 1,
+        "end": "2026-12-27",
+        "start": "2026-12-27"
       }
     ]
   },
